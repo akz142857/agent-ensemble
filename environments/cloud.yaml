@@ -1,0 +1,6 @@
+name: agent-ensemble-env
+config:
+  type: cloud
+  networking:
+    type: limited
+    allow_package_managers: true
